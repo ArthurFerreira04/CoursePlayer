@@ -1,0 +1,36 @@
+{
+  "lessons": [
+    {
+      "id": "1",
+      "title": "Introdução ao AVFoundation",
+      "description": "Conheça os fundamentos do framework de mídia da Apple: AVPlayer, AVPlayerItem e streaming adaptativo HLS.",
+      "duration": 634,
+      "videoUrl": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "thumbnailUrl": "https://picsum.photos/seed/course-av/640/360"
+    },
+    {
+      "id": "2",
+      "title": "Como funciona o HLS",
+      "description": "Entenda playlists .m3u8, segmentos e adaptive bitrate streaming na prática.",
+      "duration": 480,
+      "videoUrl": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8",
+      "thumbnailUrl": "https://picsum.photos/seed/course-hls/640/360"
+    },
+    {
+      "id": "3",
+      "title": "Controles customizados de playback",
+      "description": "Implemente play, pause, seek e barra de progresso com AVPlayer e observers.",
+      "duration": 360,
+      "videoUrl": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "thumbnailUrl": "https://picsum.photos/seed/course-controls/640/360"
+    },
+    {
+      "id": "4",
+      "title": "Tratamento de erros de mídia",
+      "description": "Demonstração de fluxo de erro quando o stream HLS não está disponível.",
+      "duration": 120,
+      "videoUrl": "https://url-invalida.exemplo/stream-inexistente.m3u8",
+      "thumbnailUrl": "https://picsum.photos/seed/course-error/640/360"
+    }
+  ]
+}
