@@ -84,7 +84,7 @@ O player é **custom em SwiftUI** (sem AVKit). Combine não é utilizado neste r
 ## Getting Started
 
 ```bash
-git clone https://github.com/<seu-usuario>/CoursePlayer.git
+git clone https://github.com/ArthurFerreira04/CoursePlayer.git
 cd CoursePlayer
 open CoursePlayer.xcodeproj
 ```
