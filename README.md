@@ -8,19 +8,11 @@ A camada de dados consome JSON no bundle; o contrato de repositório permite sub
 
 ![Demonstração do CoursePlayer](docs/demo.gif)
 
-> Adicione um GIF em `docs/demo.gif` (recomendado: 720×1280, ~15–30 s, fluxo lista → detalhe → play/seek).
-
 ## Screenshots
 
 | Lista de aulas | Tela de detalhes | Player em reprodução |
 | :---: | :---: | :---: |
 | ![Lista de aulas](docs/screenshots/lesson-list.png) | ![Tela de detalhes](docs/screenshots/lesson-detail.png) | ![Player em reprodução](docs/screenshots/player-playing.png) |
-
-Arquivos esperados:
-
-- `docs/screenshots/lesson-list.png`
-- `docs/screenshots/lesson-detail.png`
-- `docs/screenshots/player-playing.png`
 
 ## Features
 
